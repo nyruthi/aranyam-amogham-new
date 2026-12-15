@@ -5,9 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Our Story – ARANYAM | The Jungle Theme Restaurant</title>
 <meta name="description" content="Aranyam was born from a shared dream to create a one-of-a-kind dining destination where food, nature, and celebration come together in Telangana.">
+<link rel="canonical" href="https://aranyam-amogham.com/aranyam-about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aranyam">
+<meta property="og:title" content="Our Story – ARANYAM">
+<meta property="og:description" content="Discover the people and story behind Aranyam, a nature-inspired dining destination in Telangana.">
+<meta property="og:url" content="https://aranyam-amogham.com/aranyam-about/">
+<meta property="og:image" content="https://aranyam-amogham.com/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-03-at-5.13.47-PM-2-4-1024x683.jpeg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="/wp-content/uploads/fbrfg/favicon.ico">
 <style>
 :root{--gold:#d4a017;--gold-l:#dfba6b;--gold-d:rgba(212,160,23,.22);--bg:#041504;--bg2:#050505;--t:#e8f5e8;--td:rgba(232,245,232,.65);--tdm:rgba(232,245,232,.58)}
@@ -156,8 +163,11 @@ footer{background:var(--bg2);border-top:1px solid rgba(212,160,23,.08);padding:3
 @media(max-width:900px){.nav-ul,.btn-bk{display:none}.hbg{display:block}.story-g{grid-template-columns:1fr;gap:2rem}.founders-track{grid-template-columns:repeat(2,1fr)}.food-imgs{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:none}.stat:nth-child(3){border-top:1px solid rgba(212,160,23,.1)}.ft-g{grid-template-columns:1fr}.ft-bot{flex-direction:column;gap:.5rem;text-align:center}}
 @media(max-width:600px){.sec{padding:3.5rem 1.2rem}.founders-track{display:flex;overflow-x:auto;overflow-y:hidden;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:1rem;padding-bottom:.8rem;scroll-snap-type:x mandatory}.founders-track::-webkit-scrollbar{display:none}.founder{flex-shrink:0;width:78vw;scroll-snap-align:center}.founder-dots{display:flex}.food-imgs{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="/aranyam-theme.css">
 </head>
 <body>
+
+<a class="skip-link" href="#main-content">Skip to content</a>
 
 <header id="hdr">
   <div class="top-line"></div>
@@ -167,199 +177,199 @@ footer{background:var(--bg2);border-top:1px solid rgba(212,160,23,.08);padding:3
       <div class="logo-vline"></div>
       <div class="logo-t">
         <span class="logo-n">ARANYAM</span>
-        <span class="logo-s">Jungle Theme Restaurant</span>
+        <span class="logo-s">The Jungle Theme Restaurant</span>
         <div class="logo-sep"><span class="logo-sep-dot"></span></div>
         <span class="logo-u">A Unit Of Amogham Foods</span>
       </div>
     </a>
-    <ul class="nav-ul">
-      <li><a href="/aranyam/">Home</a></li>
-      <li><a href="/aranyam-about/" class="ac">About</a></li>
-      <li><a href="/aranyam-gallery/">Gallery</a></li>
-      <li><a href="/aranyam-contact/">Contact</a></li>
-    </ul>
-    <a href="https://wa.me/917330962111" target="_blank" rel="noopener" class="btn-bk">Book a Table – Warangal</a>
-    <button class="hbg" id="hbg" aria-label="Menu">&#9776;</button>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <ul class="nav-ul">
+        <li><a href="/aranyam/">Home</a></li>
+        <li><a href="/aranyam-about/" class="ac" aria-current="page">Our Story</a></li>
+        <li><a href="/aranyam/#experience">Experience</a></li>
+        <li><a href="/aranyam/#menu">Menu</a></li>
+        <li><a href="/aranyam-gallery/">Gallery</a></li>
+        <li><a href="/aranyam/#locations">Locations</a></li>
+        <li><a href="https://aranyam-amogham.com/amogham-home/">Banquets</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="btn-bk" data-open-reservation>Reserve a Table</button>
+    <button class="hbg" id="hbg" aria-label="Menu" aria-controls="mobMenu" aria-expanded="false">&#9776;</button>
   </div>
 </header>
 
-<div class="mob-menu" id="mobMenu">
-  <button class="mob-close" id="mobClose">&#x2715;</button>
+<nav class="mob-menu" id="mobMenu" aria-label="Mobile navigation" aria-hidden="true">
+  <button class="mob-close" id="mobClose" aria-label="Close menu">&#x2715;</button>
   <a href="/aranyam/">Home</a>
-  <a href="/aranyam-about/">About</a>
+  <a href="/aranyam-about/" aria-current="page">Our Story</a>
+  <a href="/aranyam/#experience">Experience</a>
+  <a href="/aranyam/#menu">Menu</a>
   <a href="/aranyam-gallery/">Gallery</a>
-  <a href="/aranyam-contact/">Contact</a>
-  <a href="https://wa.me/917330962111" target="_blank" style="color:var(--gold)">Book a Table – Warangal</a>
-</div>
+  <a href="/aranyam/#locations">Locations</a>
+  <a href="https://aranyam-amogham.com/amogham-home/">Banquets</a>
+  <a href="/aranyam-contact/#locations" data-open-reservation>Reserve a Table</a>
+</nav>
 
-<!-- PAGE HERO -->
-<div class="pg-hero">
-  <div class="pg-hero-bg" style="background-image:url('/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-03-at-5.13.47-PM-2-4-1024x683.jpeg')"></div>
-  <div class="pg-hero-ov"></div>
-  <div class="pg-hero-gr"></div>
-  <div class="pg-hero-c" id="heroC">
-    <p class="lbl">Who We Are</p>
-    <h1>Our Story</h1>
-    <p class="sub">The Minds Behind Aranyam</p>
-  </div>
-</div>
-
-<!-- STATS -->
-<div class="stats rv">
-  <div class="stat"><div class="stat-n">2023</div><div class="stat-l">Founded</div></div>
-  <div class="stat"><div class="stat-n">3</div><div class="stat-l">Locations</div></div>
-  <div class="stat"><div class="stat-n">4</div><div class="stat-l">Founders</div></div>
-  <div class="stat"><div class="stat-n">100+</div><div class="stat-l">Dishes</div></div>
-</div>
-
-<div class="wave-divider"><span></span><svg width="28" height="14" viewBox="0 0 28 14" fill="none"><path d="M0 7 Q7 0 14 7 Q21 14 28 7" stroke="#d4a017" stroke-width=".8" fill="none"/><circle cx="14" cy="7" r="1.8" fill="#d4a017" opacity=".7"/></svg><span></span></div>
-
-<!-- OUR STORY + MEET OUR TEAM (one section, matching Vercel layout) -->
-<section class="sec" id="team" style="background:var(--bg2)">
-  <div class="si">
-
-    <!-- Our Story -->
-    <div class="story-g">
-      <div class="story-img rv rv-l">
-        <img src="/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-03-at-5.13.47-PM-1-4-1024x683.jpeg" alt="Aranyam Interior" loading="lazy">
-        <span class="story-img-cap">Where Nature Meets Nourishment</span>
-      </div>
-      <div class="story-txt rv rv-r">
-        <p class="lbl">Our Beginning</p>
-        <h2 class="ttl">Born in the Wild</h2>
-        <div class="gd gd-l"><span></span><span class="dot"></span><span></span></div>
-        <p>Aranyam was born from a shared dream to create a one-of-a-kind destination where food, nature, and celebration come together. Our journey started with four passionate individuals from diverse backgrounds who came together with a common goal &mdash; to redefine the way people experience dining in Telangana.</p>
-        <p>The name <strong style="color:var(--gold)">Aranyam</strong> (meaning "forest" in Telugu and Sanskrit) reflects our core philosophy: bringing the magic of the wild to your dining table.</p>
-        <blockquote>"At Aranyam, the jungle sets the mood &mdash; and every meal writes its own story."</blockquote>
-        <p>What began as a bold dream in Warangal has grown into four thriving sanctuaries across Telangana. From the heritage streets of Karimnagar to Hyderabad and Khammam, Aranyam continues to bring families together, turn celebrations into memories, and transform every meal into a moment worth reliving.</p>
-      </div>
-    </div>
-
-    <!-- Internal divider -->
-    <div style="display:flex;align-items:center;gap:1rem;margin:4rem 0">
-      <div style="flex:1;height:1px;background:linear-gradient(to right,transparent,rgba(212,160,23,.2))"></div>
-      <svg width="28" height="14" viewBox="0 0 28 14" fill="none" style="opacity:.45"><path d="M0 7 Q7 0 14 7 Q21 14 28 7" stroke="#d4a017" stroke-width=".8" fill="none"/><circle cx="14" cy="7" r="1.8" fill="#d4a017" opacity=".7"/></svg>
-      <div style="flex:1;height:1px;background:linear-gradient(to left,transparent,rgba(212,160,23,.2))"></div>
-    </div>
-
-    <!-- Meet Our Team -->
-    <div class="sh" style="margin-bottom:2.5rem">
-      <p class="lbl">Roots of Aranyam</p>
-      <h2 class="ttl">The Founders</h2>
-      <div class="gd"><span></span><span class="dot"></span><span></span></div>
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.08rem;color:var(--tdm);max-width:520px;margin:.6rem auto 0">Bound by passion, driven by purpose &mdash; the people who planted the seed of Aranyam.</p>
-    </div>
-
-    <div class="founders-track-wrap">
-      <div class="founders-track" id="foundersTrack">
-        <article class="founder">
-          <div class="founder-img-wrap">
-            <img src="/wp-content/uploads/aranyam-menu/founder1.jpg" alt="Rakesh Reddy" width="300" height="375">
-          </div>
-          <div class="founder-grad"></div>
-          <div class="founder-info">
-            <h4 class="founder-name">Rakesh Reddy</h4>
-            <div class="founder-line"></div>
-          </div>
-        </article>
-        <article class="founder">
-          <div class="founder-img-wrap">
-            <img src="/wp-content/uploads/aranyam-menu/founder2.jpg" alt="Arun Kumar K" width="300" height="375">
-          </div>
-          <div class="founder-grad"></div>
-          <div class="founder-info">
-            <h4 class="founder-name">Arun Kumar K</h4>
-            <div class="founder-line"></div>
-          </div>
-        </article>
-        <article class="founder">
-          <div class="founder-img-wrap">
-            <img src="/wp-content/uploads/aranyam-menu/founder3.jpg" alt="Bhuvan B" width="300" height="375">
-          </div>
-          <div class="founder-grad"></div>
-          <div class="founder-info">
-            <h4 class="founder-name">Bhuvan B</h4>
-            <div class="founder-line"></div>
-          </div>
-        </article>
-        <article class="founder">
-          <div class="founder-img-wrap">
-            <img src="/wp-content/uploads/aranyam-menu/founder4.jpg" alt="Sandeep Goud" width="300" height="375">
-          </div>
-          <div class="founder-grad"></div>
-          <div class="founder-info">
-            <h4 class="founder-name">Sandeep Goud</h4>
-            <div class="founder-line"></div>
-          </div>
-        </article>
-      </div>
-      <div class="founder-dots" id="founderDots">
-        <button class="founder-dot ac" data-i="0"></button>
-        <button class="founder-dot" data-i="1"></button>
-        <button class="founder-dot" data-i="2"></button>
-        <button class="founder-dot" data-i="3"></button>
-      </div>
-    </div>
-
-    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.25rem;color:var(--gold);text-align:center;margin-top:3.5rem;letter-spacing:.02em">&ldquo;At Aranyam, the jungle sets the mood &mdash; and every meal writes its own story.&rdquo;</p>
-
+<main id="main-content" class="about-page" tabindex="-1">
+<section class="story-hero">
+  <div class="story-hero-bg"></div>
+  <div class="story-hero-overlay"></div>
+  <div class="story-hero-content">
+    <p class="story-eyebrow">Where Nature Meets Hospitality</p>
+    <h1>A Story Rooted in Nature.</h1>
+    <p>Born from a shared vision to create a dining destination where extraordinary spaces, memorable flavours and togetherness come naturally.</p>
   </div>
 </section>
 
-<div class="wave-divider"><span></span><svg width="28" height="14" viewBox="0 0 28 14" fill="none"><path d="M0 7 Q7 0 14 7 Q21 14 28 7" stroke="#d4a017" stroke-width=".8" fill="none"/><circle cx="14" cy="7" r="1.8" fill="#d4a017" opacity=".7"/></svg><span></span></div>
+<section class="story-stats" aria-label="Aranyam facts">
+  <div><strong>2023</strong><span>Established</span></div>
+  <div><strong>4</strong><span>Locations</span></div>
+  <div><strong>4</strong><span>Founders</span></div>
+  <div><strong>100+</strong><span>Dishes</span></div>
+</section>
 
-<!-- OUR FOOD -->
-<section class="sec" style="background:var(--bg2)">
-  <div class="si">
-    <div class="sh rv">
-      <p class="lbl">From the Forest Kitchen</p>
-      <h2 class="ttl">Our Food</h2>
-      <div class="gd"><span></span><span class="dot"></span><span></span></div>
+<section class="story-vision" aria-labelledby="visionTitle">
+  <div class="story-vision-image"><img src="/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-03-at-5.13.47-PM-1-4-1024x683.jpeg" alt="Aranyam interior" loading="lazy"></div>
+  <div class="story-vision-copy">
+    <p class="story-eyebrow">The Aranyam Story</p>
+    <h2 id="visionTitle">A Place to Gather.<br>A Reason to Celebrate.</h2>
+    <p>Aranyam began with a simple vision: to create a dining destination where good food, memorable spaces and the joy of togetherness feel effortless.</p>
+    <p>Four passionate individuals came together to reimagine dining in Telangana, bringing nature, warmth and hospitality into every experience.</p>
+    <p>The name <strong>Aranyam</strong> means “forest” in Telugu and Sanskrit, inspiring a setting where guests can slow down, connect and make lasting memories.</p>
+  </div>
+</section>
+
+<section class="story-founders" aria-labelledby="foundersTitle">
+  <div class="story-section-heading"><p class="story-eyebrow">The Founding Team</p><h2 id="foundersTitle">Four Minds. One Vision.</h2></div>
+  <div class="founders-track-wrap">
+    <div class="founders-track" id="foundersTrack">
+      <article class="founder"><div class="founder-img-wrap"><img src="/wp-content/uploads/aranyam-menu/founder1.jpg" alt="Rakesh Reddy" width="300" height="375" loading="lazy"></div><div class="founder-info"><h3 class="founder-name">Rakesh Reddy</h3></div></article>
+      <article class="founder"><div class="founder-img-wrap"><img src="/wp-content/uploads/aranyam-menu/founder2.jpg" alt="Arun Kumar K" width="300" height="375" loading="lazy"></div><div class="founder-info"><h3 class="founder-name">Arun Kumar K</h3></div></article>
+      <article class="founder"><div class="founder-img-wrap"><img src="/wp-content/uploads/aranyam-menu/founder3.jpg" alt="Bhuvan B" width="300" height="375" loading="lazy"></div><div class="founder-info"><h3 class="founder-name">Bhuvan B</h3></div></article>
+      <article class="founder"><div class="founder-img-wrap"><img src="/wp-content/uploads/aranyam-menu/founder4.jpg" alt="Sandeep Goud" width="300" height="375" loading="lazy"></div><div class="founder-info"><h3 class="founder-name">Sandeep Goud</h3></div></article>
     </div>
-    <div class="food-lead rv">
-      <p>At Aranyam, every dish tells a story from the forest. Inspired by tribal kitchens and jungle-side cooking traditions, our menu is a celebration of earthy flavors, wild ingredients, and age-old techniques. From bamboo-cooked biryanis to smoky tandoori platters, we bring you food that&rsquo;s as close to nature as it gets &mdash; bold, rustic, and unforgettable.</p>
-      <p>Our chefs craft each item using hand-pounded spices, regional herbs, and natural cooking methods like charcoal smoking, bamboo steaming, and slow clay-pot cooking. Whether it&rsquo;s our fiery Gongura Chicken, the aromatic Nalli Ghosh Biryani, or the soothing Shahi Tukda &mdash; every bite is designed to give you a taste of the wild.</p>
-      <p class="wild">&#127795; No artificial frills. Just forest-flavoured thrills.</p>
-    </div>
-    <div class="food-imgs">
-      <div class="food-img rv rv-d1"><img src="/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-07-at-10.30.05-AM-1-1-1024x682.jpeg" alt="Signature Dish" loading="lazy"></div>
-      <div class="food-img rv rv-d2"><img src="/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-03-at-5.13.47-PM-1-2-1024x683.jpeg" alt="Aranyam Ambience" loading="lazy"></div>
-      <div class="food-img rv rv-d3"><img src="/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-07-at-10.30.05-AM-3-1-1024x585.jpeg" alt="Forest Food" loading="lazy"></div>
+    <div class="founder-dots" id="founderDots" aria-label="Founder navigation">
+      <button class="founder-dot ac" data-i="0" aria-label="Show founder 1" aria-pressed="true"></button>
+      <button class="founder-dot" data-i="1" aria-label="Show founder 2" aria-pressed="false"></button>
+      <button class="founder-dot" data-i="2" aria-label="Show founder 3" aria-pressed="false"></button>
+      <button class="founder-dot" data-i="3" aria-label="Show founder 4" aria-pressed="false"></button>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="cta" style="background:linear-gradient(135deg,rgba(13,64,13,.32),var(--bg))">
-  <div class="cta-in rv">
-    <p class="lbl" style="margin-bottom:.6rem">Begin Your Journey</p>
-    <h2 class="cta-t">Ready to Dine<br>in the Wild?</h2>
-    <p class="cta-d">Reserve your table through WhatsApp and immerse yourself in an unparalleled jungle dining experience.</p>
-    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
-      <a href="https://wa.me/917330962111" target="_blank" rel="noopener" class="btn-p">&#128140; Reserve in Warangal via WhatsApp</a>
-      <a href="/aranyam-contact/" class="btn-o">Find Us</a>
-    </div>
+<section class="story-pillars" aria-labelledby="pillarsTitle">
+  <div class="story-section-heading"><p class="story-eyebrow">The Aranyam Experience</p><h2 id="pillarsTitle">What Makes Aranyam, Aranyam.</h2></div>
+  <div class="story-pillar">
+    <div class="story-pillar-image"><img src="/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-03-at-5.13.47-PM-1-2-1024x683.jpeg" alt="Aranyam dining experience" loading="lazy"></div>
+    <div class="story-pillar-copy"><span>01</span><p class="story-eyebrow">The Experience</p><h3>Nature-inspired ambience.</h3><p>Memorable dining spaces bring people together around conversation, celebration and time well spent.</p></div>
+  </div>
+  <div class="story-pillar story-pillar-reverse">
+    <div class="story-pillar-image"><img src="/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-07-at-10.30.05-AM-1-1-1024x682.jpeg" alt="Aranyam signature food" loading="lazy"></div>
+    <div class="story-pillar-copy"><span>02</span><p class="story-eyebrow">The Flavours</p><h3>Food at the heart of the experience.</h3><p>Distinct regional flavours and carefully prepared dishes give every visit a memorable culinary focus.</p></div>
+  </div>
+  <div class="story-pillar">
+    <div class="story-pillar-image"><img src="/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-03-at-5.13.46-PM-1024x683.jpeg" alt="Aranyam destination" loading="lazy"></div>
+    <div class="story-pillar-copy"><span>03</span><p class="story-eyebrow">The Togetherness</p><h3>Made for shared moments.</h3><p>Families, friends and celebrations find a destination designed for meaningful time together.</p></div>
   </div>
 </section>
+
+<section class="story-locations" id="storyLocations" aria-labelledby="locationsTitle">
+  <div class="story-section-heading"><p class="story-eyebrow">Across Telangana</p><h2 id="locationsTitle">One Vision. Four Destinations.</h2></div>
+  <div class="story-location-grid">
+    <a href="/aranyam-contact/#locations"><span>01</span><strong>Warangal</strong><small>Hanamkonda</small></a>
+    <a href="/aranyam-contact/#locations"><span>02</span><strong>Hyderabad</strong><small>Malkajgiri</small></a>
+    <a href="/aranyam-contact/#locations"><span>03</span><strong>Karimnagar</strong><small>Vavilalapally</small></a>
+    <a href="/aranyam-contact/#locations"><span>04</span><strong>Khammam</strong><small>Bank Colony</small></a>
+  </div>
+</section>
+
+<section class="story-closing">
+  <div class="story-closing-bg"></div>
+  <div class="story-closing-overlay"></div>
+  <div class="story-closing-content">
+    <p class="story-eyebrow">Visit Aranyam</p>
+    <h2>Every Visit Becomes a Memory.</h2>
+    <p>We look forward to welcoming you to Aranyam.</p>
+    <a href="/aranyam-contact/#locations">Explore Our Locations</a>
+  </div>
+</section>
+</main>
+
+<dialog class="reservation-dialog" id="reservationDialog" aria-labelledby="reservationTitle" aria-describedby="reservationIntro">
+  <div class="reservation-dialog-inner">
+    <button type="button" class="reservation-close" data-close-reservation aria-label="Close location choices">&times;</button>
+    <p class="lbl">Choose a Location</p>
+    <h2 class="reservation-title" id="reservationTitle">Reserve a Table</h2>
+    <p class="reservation-intro" id="reservationIntro">Choose your branch to continue to WhatsApp and request a reservation.</p>
+    <div class="reservation-options">
+      <a class="reservation-option" href="https://wa.me/917330962111" target="_blank" rel="noopener" aria-label="Request a reservation at Hanamkonda, Warangal on WhatsApp. Phone +91 73309 62111">
+        <span class="reservation-branch">Hanamkonda, Warangal</span><span class="reservation-phone">+91 73309 62111</span><span class="reservation-action">Continue to WhatsApp</span>
+      </a>
+      <a class="reservation-option" href="https://wa.me/918008872112" target="_blank" rel="noopener" aria-label="Request a reservation at Malkajgiri, Hyderabad on WhatsApp. Phone +91 80088 72112">
+        <span class="reservation-branch">Malkajgiri, Hyderabad</span><span class="reservation-phone">+91 80088 72112</span><span class="reservation-action">Continue to WhatsApp</span>
+      </a>
+      <a class="reservation-option" href="https://wa.me/918121278860" target="_blank" rel="noopener" aria-label="Request a reservation at Karimnagar on WhatsApp. Phone +91 81212 78860">
+        <span class="reservation-branch">Karimnagar</span><span class="reservation-phone">+91 81212 78860</span><span class="reservation-action">Continue to WhatsApp</span>
+      </a>
+      <a class="reservation-option" href="https://wa.me/918897387775" target="_blank" rel="noopener" aria-label="Request a reservation at Khammam on WhatsApp. Phone +91 88973 87775">
+        <span class="reservation-branch">Khammam</span><span class="reservation-phone">+91 88973 87775</span><span class="reservation-action">Continue to WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</dialog>
 
 <footer>
   <div class="ft-g">
-    <div class="ft-brand"><h3>ARANYAM</h3><p class="sub">The Jungle Theme Restaurant</p><p class="tg">A Unit Of Amogham Foods. Four sacred groves across Telangana where nature, luxury, and culinary artistry converge.</p></div>
-    <div><p class="ft-h">Navigate</p><ul class="ft-ul"><li><a href="/aranyam/">Home</a></li><li><a href="/aranyam-about/">Our Story</a></li><li><a href="/aranyam-gallery/">Gallery</a></li><li><a href="/aranyam-contact/">Contact &amp; Reserve</a></li></ul></div>
-    <div class="ft-co"><p class="ft-h">Our Locations</p><p>&#128205; Hanamkonda, Warangal<br>&#128222; +91 73309 62111</p><p>&#128205; Malkajgiri, Hyderabad<br>&#128222; +91 80088 72112</p><p>&#128205; Karimnagar<br>&#128222; +91 81212 78860</p><p>&#128205; Khammam<br>Krishna Function Hall, Previously, Khammam Bypass Rd, Bank Colony, Khammam, Telangana 507002<br>&#128222; <a href="tel:+918897387775">+91 88973 87775</a><br><a href="https://maps.app.goo.gl/HjepeHSbRXGQFjPDA" target="_blank" rel="noopener">Google Maps</a></p></div>
+    <div class="ft-brand"><h3>ARANYAM</h3><p class="sub">The Jungle Theme Restaurant</p><p class="tg">A Unit of Amogham Foods. Four destinations across Telangana.</p><a href="https://www.instagram.com/aranyamjunglerestaurant" target="_blank" rel="noopener" class="ft-ig">&#128247; @aranyamjunglerestaurant</a></div>
+    <div><p class="ft-h">Navigate</p><ul class="ft-ul"><li><a href="/aranyam/">Home</a></li><li><a href="/aranyam-about/">Our Story</a></li><li><a href="/aranyam/#menu">Menu</a></li><li><a href="/aranyam-gallery/">Gallery</a></li><li><a href="/aranyam/#locations">Locations</a></li><li><a href="/aranyam-contact/">Contact &amp; Reserve</a></li></ul></div>
+    <div class="ft-co">
+      <p class="ft-h">Our Locations</p>
+      <p>&#128205; Hanamkonda, Warangal<br>&#128222; <a href="tel:+917330962111">+91 73309 62111</a></p>
+      <p>&#128205; Malkajgiri, Hyderabad<br>&#128222; <a href="tel:+918008872112">+91 80088 72112</a></p>
+      <p>&#128205; Karimnagar<br>&#128222; <a href="tel:+918121278860">+91 81212 78860</a></p>
+      <p>&#128205; Khammam<br>&#128222; <a href="tel:+918897387775">+91 88973 87775</a></p>
+    </div>
   </div>
-  <div class="ft-bot"><p>&copy; 2025 Aranyam Restaurant &mdash; A Unit of Amogham Foods.</p><p>Crafted With Cinematic Luxury Experience</p></div>
+  <div class="ft-bot"><p>&copy; 2025 Aranyam Restaurant &mdash; A Unit of Amogham Foods.</p></div>
 </footer>
 
 <script>
 const hdr=document.getElementById('hdr');
 window.addEventListener('scroll',()=>hdr.classList.toggle('s',window.scrollY>48),{passive:true});
 const mobMenu=document.getElementById('mobMenu');
-document.getElementById('hbg').onclick=()=>{mobMenu.classList.add('open');document.body.style.overflow='hidden'};
-document.getElementById('mobClose').onclick=()=>{mobMenu.classList.remove('open');document.body.style.overflow=''};
-mobMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobMenu.classList.remove('open');document.body.style.overflow=''}));
-/* Hero load */
-setTimeout(()=>document.getElementById('heroC').classList.add('loaded'),200);
+const menuButton=document.getElementById('hbg');
+const mobileCloseButton=document.getElementById('mobClose');
+menuButton.onclick=()=>{
+  mobMenu.classList.add('open');
+  mobMenu.setAttribute('aria-hidden','false');
+  menuButton.setAttribute('aria-expanded','true');
+  document.body.style.overflow='hidden';
+  mobileCloseButton.focus();
+};
+function closeMob(){
+  mobMenu.classList.remove('open');
+  mobMenu.setAttribute('aria-hidden','true');
+  menuButton.setAttribute('aria-expanded','false');
+  document.body.style.overflow='';
+  menuButton.focus();
+}
+mobileCloseButton.onclick=closeMob;
+mobMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMob));
+const reservationDialog=document.getElementById('reservationDialog');
+document.querySelectorAll('[data-open-reservation]').forEach(trigger=>trigger.addEventListener('click',e=>{
+  e.preventDefault();
+  if(!reservationDialog.open)reservationDialog.showModal();
+}));
+document.querySelector('[data-close-reservation]').addEventListener('click',()=>reservationDialog.close());
+document.addEventListener('keydown',e=>{
+  if(!mobMenu.classList.contains('open'))return;
+  if(e.key==='Escape')closeMob();
+  if(e.key==='Tab'){
+    const controls=[mobileCloseButton,...mobMenu.querySelectorAll('a[href]')];
+    if(e.shiftKey&&document.activeElement===controls[0]){e.preventDefault();controls[controls.length-1].focus()}
+    else if(!e.shiftKey&&document.activeElement===controls[controls.length-1]){e.preventDefault();controls[0].focus()}
+  }
+});
 /* Scroll reveal */
 const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vi');obs.unobserve(e.target)}})},{threshold:0.1,rootMargin:'0px 0px -50px 0px'});
 /* Mobile founder dots */
@@ -370,12 +380,22 @@ if(ft&&dots.length){
     const cards=ft.querySelectorAll('.founder');
     const cw=cards[0]?.offsetWidth+parseInt(getComputedStyle(ft).gap)||1;
     const idx=Math.round(ft.scrollLeft/cw);
-    dots.forEach((d,i)=>d.classList.toggle('ac',i===idx));
+    dots.forEach((d,i)=>{
+      d.classList.toggle('ac',i===idx);
+      d.setAttribute('aria-pressed',String(i===idx));
+    });
   },{passive:true});
   dots.forEach(d=>d.addEventListener('click',()=>{
     const i=+d.dataset.i;
     const cards=ft.querySelectorAll('.founder');
-    ft.scrollTo({left:cards[i]?.offsetLeft-ft.offsetLeft,behavior:'smooth'});
+    const target=cards[i];
+    if(target&&cards[0]){
+      ft.scrollTo({left:target.offsetLeft-ft.offsetLeft-cards[0].offsetLeft,behavior:'smooth'});
+      dots.forEach((dot,index)=>{
+        dot.classList.toggle('ac',index===i);
+        dot.setAttribute('aria-pressed',String(index===i));
+      });
+    }
   }));
 }
 document.querySelectorAll('.rv,.rv-l,.rv-r').forEach(el=>obs.observe(el));
